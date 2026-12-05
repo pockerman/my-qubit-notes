@@ -69,9 +69,6 @@ a qubit can have more than two states (i.e. on/off). Similarly, qubit-notes are 
 - <a href="embedded_systems/2026-01-24-Cross-Compilation.md">qubit-note: Cross Compiling C++ on Linux</a>
 - <a href="robotics/2026-07-19-Encoders.md">qubit-notes: Encoders</a>
 - <a href="robotics/2026-07-19-Servo-Motors.md">qubit-note: Servo Motors</a>
-- <a href="robotics/2026-06-28-RaspeberryPi-Series-Connect-Pi-SSH.md">qubit-note: Connect to RaspberryPi Using SSH</a>
-- <a href="robotics/2025-12-30-connect-raspberrypi-connect.md">qubit-note: Connect to RaspberryPi Using Raspberry Pi Connect</a>
-
 
 ## Electronics
 
