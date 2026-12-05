@@ -71,7 +71,7 @@ a qubit can have more than two states (i.e. on/off). Similarly, qubit-notes are 
 - <a href="robotics/2026-07-19-Servo-Motors.md">qubit-note: Servo Motors</a>
 - <a href="robotics/2026-06-28-RaspeberryPi-Series-Connect-Pi-SSH.md">qubit-note: Connect to RaspberryPi Using SSH</a>
 - <a href="robotics/2025-12-30-connect-raspberrypi-connect.md">qubit-note: Connect to RaspberryPi Using Raspberry Pi Connect</a>
-- <a href="robotics/2026-09-20-SET-UP-RP.md">qubit-note: Set Up Raspberry Pi</a>
+
 
 ## Electronics
 
