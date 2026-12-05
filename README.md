@@ -62,8 +62,7 @@ a qubit can have more than two states (i.e. on/off). Similarly, qubit-notes are 
 
 
 ## Robotics & Embedded Systems Engineering
-
-- <a href="robotics/2026-08-22-ARDUINO-DC-MOTOR-CONTROL.md">qubit-note: Arduino DC Moror Control</a> 
+ 
 - <a href="robotics/2026-07-11-MQTT-101.md">qubit-note: MQTT 101</a>
 - <a href="robotics/2026-07-19-Encoders.md">qubit-notes: Encoders</a>
 - <a href="robotics/2026-07-19-Servo-Motors.md">qubit-note: Servo Motors</a>
