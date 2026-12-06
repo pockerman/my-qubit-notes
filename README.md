@@ -60,13 +60,6 @@ a qubit can have more than two states (i.e. on/off). Similarly, qubit-notes are 
 - <a href="software_engineering/2025-04-22-backend-for-frontend-pattern.md">qubit-note: Architecture | Backend-for-frontend Pattern</a>
 - <a href="software_engineering/2025-04-20-managing-distributed-workflows.md">qubit-note: Architecture | Managing Distributed Workflows</a>
 
-
-## Robotics & Embedded Systems Engineering
- 
-- <a href="robotics/2026-07-11-MQTT-101.md">qubit-note: MQTT 101</a>
-- <a href="robotics/2026-07-19-Encoders.md">qubit-notes: Encoders</a>
-- <a href="robotics/2026-07-19-Servo-Motors.md">qubit-note: Servo Motors</a>
-
 ## Electronics
 
 - <a href="electronics/2026-02-08-Resistors.md">Resistors</a>
