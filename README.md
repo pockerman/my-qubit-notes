@@ -83,7 +83,6 @@ a qubit can have more than two states (i.e. on/off). Similarly, qubit-notes are 
 - <a href="ai_eng/2025-09-12-weighted-fusion-multi-stage-retrieval-multi-modal-rag.md">qubit-note: RAG | Hybrid & Multi-stage Retrieval</a>
 - <a href="ai_eng/2025-08-31-RAG-or-fine-tuning.md">qubit-note: RAG  | RAG or Fine Tuning?</a>
 - <a href="ai_eng/2026-05-14-Embeddings-And-Vector-Search.md">qubit-note: RAG | Embdeddings and Vector Search</a>
-- <a href="ai_eng/2025-08-21-indexing-for-rag.md">qubit-note: RAG  | Indexing for RAG</a>
 - <a href="ai_eng/2026-05-16-Hands-On-Create-Curruncy-Excahnge-Assistant.md">qubit-note: LLM Basics | Hands On | Create a Currency Exchange Assistant</a>
 
 
