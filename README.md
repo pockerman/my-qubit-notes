@@ -74,11 +74,6 @@ a qubit can have more than two states (i.e. on/off). Similarly, qubit-notes are 
 - <a href="ai_eng/2025-12-22-build-local-mcp-server-3.md">qubit-note: MCP Part 4 | Build an MCP Server</a>
 - <a href="ai_eng/2025-12-21-build-local-mcp-server-and-client-2.md">qubit-note: MCP Part 3 | Build an MCP Server</a>
 - <a href="ai_eng/2025-08-27-build-local-mcp-server-and-client.md">qubit-note: MCP Part 2 | Build an MCP Server</a>
-- <a href="ai_eng/2025-04-23-model-context-protocol.md">qubit-note: MCP Part 1 | Model Context Protocol or MCP</a>
-- <a href="ai_eng/2026-05-05-Hands-On-Hybrid-Retrieval.md">qubit-note: RAG | Hands On | Hybrid Retrieval</a>
-- <a href="ai_eng/2026-05-14-Embeddings-And-Vector-Search.md">qubit-note: RAG | Embdeddings and Vector Search</a>
-- <a href="ai_eng/2026-05-16-Hands-On-Create-Curruncy-Excahnge-Assistant.md">qubit-note: LLM Basics | Hands On | Create a Currency Exchange Assistant</a>
-
 
 ## Machine learning 
 
