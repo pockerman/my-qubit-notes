@@ -66,7 +66,6 @@ a qubit can have more than two states (i.e. on/off). Similarly, qubit-notes are 
 - <a href="ai_eng/agents/2025-08-25-ai-agents-vs-mcp.md">qubit-note: AI Agents | AI Agent vs MCP</a>
 - <a href="ai_eng/agents/2026-05-16-AI-Agents-Hands-On-Agentic-RAG.md">qubit-note: AI Agents | Hands On | Agentic RAG</a>
 - <a href="ai_eng/agents/2026-05-16-AI Agents-Decision-Making-AI-Agents.md">qubit-note: AI Agents | Decision Making in AI Agents</a>
-- <a href="ai_eng/agents/2026-04-05-AI-Agents-Part-Introduction.md">qubit-note: AI Agents| Introduction</a>
 - <a href="ai_eng/2025-12-27-mcp-elicitation-1.md">qubit-note: MCP Part 8 | MCP Elicitation</a>
 - <a href="ai_eng/2025-12-26-mcp-sampling.md">qubit-note: MCP Part 7 | MCP Sampling</a>
 - <a href="ai_eng/2025-12-25-build-mcp-client-1.md">qubit-note: MCP Part 6 | Build an MCP Client</a>
